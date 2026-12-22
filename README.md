@@ -10,8 +10,8 @@ I'm finishing my studies at Codam in Amsterdam. I like making things move on a s
 
 ## Best projects
 - **[cub3D](https://github.com/Liath-Vliegers-Codam/cub3D)**: a first-person 3D maze in C. I built the raycasting, minimap, player movement and camera.
-- **[FdF](https://github.com/Liath-Vliegers-Codam/FdF)**: turns height maps into 3D landscapes, in C. I presented this one to Queen Máxima at Codam's 5th anniversary 👑
 - **[PaperTrade](https://github.com/Liath-Vliegers-Codam/ft_transcendence)**: a trading practice web app. I built the Markets and Asset Detail pages in React and TypeScript, and tested the whole app.
+- **[FdF](https://github.com/Liath-Vliegers-Codam/FdF)**: turns height maps into 3D landscapes, in C. I presented this one to Queen Máxima at Codam's 5th anniversary 👑
 - **[ft_irc](https://github.com/Liath-Vliegers-Codam/ft_irc)**: a chat server in C++. I built the networking and most of the commands.
 - **[minishell](https://github.com/Liath-Vliegers-Codam/minishell)**: a small Unix shell in C. I built the parser.
 
